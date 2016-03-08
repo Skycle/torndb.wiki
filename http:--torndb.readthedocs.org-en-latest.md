@@ -1,3 +1,5 @@
+http: torndb.readthedocs.org en latest
+
 Torndb Documentation
 A lightweight wrapper around MySQLdb.
 
